@@ -79,7 +79,7 @@ endmodule
 
  
 <img width="940" height="318" alt="image" src="https://github.com/user-attachments/assets/8a343bdb-ffb4-4aac-8b88-cf59eca374a8" />
-<img width="771" height="160" alt="ex-2  TT" src="https://github.com/user-attachments/assets/1bda58cc-14f4-4abc-9398-e802c43d4e0a" />
+
 
 
 # Simulation Procedure
