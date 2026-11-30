@@ -79,6 +79,8 @@ The basic logic gates — AND, OR, and NOT — were realized using Verilog HDL:
 Y_AND = A.B
 Y_OR = A+B
 Y_NOT = A'
+<img width="771" height="160" alt="ex-2  TT" src="https://github.com/user-attachments/assets/1d7428bc-5b40-47b8-b6ff-36929f62ef50" />
+
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
